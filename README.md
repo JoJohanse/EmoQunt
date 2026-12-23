@@ -17,7 +17,7 @@ Jinja2 frontend (`/`).
 ![Vue](https://img.shields.io/badge/Vue%203-4FC08D?logo=vuedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![ECharts](https://img.shields.io/badge/ECharts-charts-AA344D)
-![License](https://img.shields.io/badge/License-MIT-yellow)
+![License](https://img.shields.io/badge/License-MITNC--1.0-red)
 
 </div>
 
@@ -363,4 +363,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## 📄 License
 
-Released under the [MIT](LICENSE) license.
+Released under the [MITNC-1.0](LICENSE) (MIT + NO CLAUDE) license.
